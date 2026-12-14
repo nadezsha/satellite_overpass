@@ -1,0 +1,6 @@
+skyfield
+numpy
+pandas
+matplotlib
+requests
+tzdata
