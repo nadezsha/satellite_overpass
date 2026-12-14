@@ -1,0 +1,55 @@
+LAPUP v2 | Predicted instrument opportunities
+Generated: 2026-12-14T08:57:27+00:00
+Provisional orbital opportunities; not confirmed acquisitions. Multiple instruments may share one pass.
+Failed satellites: None
+
+Monday 14/12/2026
+  Sentinel-3B / SLSTR | 11:08:17 local | 09:08:17 UTC | measure 10:57:27–11:38:17 | SZA 64.2 | VZA 11.9 | High | Potential swath coverage
+  PACE / HARP2 | 12:41:31 local | 10:41:31 UTC | measure 12:11:31–13:11:31 | SZA 61.6 | VZA 37.9 | Medium | Potential swath coverage
+  PACE / OCI | 12:41:31 local | 10:41:31 UTC | measure 12:11:31–13:11:31 | SZA 61.6 | VZA 37.9 | Medium | Potential swath coverage
+  NOAA-20 / VIIRS | 12:51:34 local | 10:51:34 UTC | measure 12:21:34–13:21:34 | SZA 61.8 | VZA 55.9 | Low | Potential swath coverage
+  NOAA-21 / VIIRS | 13:34:13 local | 11:34:13 UTC | measure 13:04:13–14:04:13 | SZA 63.5 | VZA 7.0 | High | Potential swath coverage
+  Sentinel-5P / TROPOMI | 14:18:13 local | 12:18:13 UTC | measure 13:48:13–14:48:13 | SZA 66.8 | VZA 40.6 | Medium | Potential swath coverage
+  NOAA-20 / VIIRS | 14:31:45 local | 12:31:45 UTC | measure 14:01:45–15:01:45 | SZA 68.1 | VZA 61.6 | Low | Potential swath coverage
+  Aqua / MODIS | 15:38:15 local | 13:38:15 UTC | measure 15:08:15–16:05:45 | SZA 76.0 | VZA 37.3 | Medium | Potential swath coverage
+
+Tuesday 15/12/2026
+  Sentinel-3B / SLSTR | 10:42:26 local | 08:42:26 UTC | measure 10:12:26–11:12:26 | SZA 66.3 | VZA 30.0 | Medium | Potential swath coverage
+  Sentinel-3A / SLSTR | 11:20:33 local | 09:20:33 UTC | measure 10:50:33–11:50:33 | SZA 63.6 | VZA 31.2 | Medium | Potential swath coverage
+  NOAA-20 / VIIRS | 12:32:56 local | 10:32:56 UTC | measure 12:02:56–13:02:56 | SZA 61.6 | VZA 66.4 | Low | Potential swath coverage
+  NOAA-21 / VIIRS | 13:15:26 local | 11:15:26 UTC | measure 12:45:26–13:45:26 | SZA 62.6 | VZA 23.2 | High | Potential swath coverage
+  PACE / HARP2 | 13:16:39 local | 11:16:39 UTC | measure 12:46:39–13:46:39 | SZA 62.6 | VZA 25.1 | High | Potential swath coverage
+  PACE / OCI | 13:16:39 local | 11:16:39 UTC | measure 12:46:39–13:46:39 | SZA 62.6 | VZA 25.1 | High | Potential swath coverage
+  Sentinel-5P / TROPOMI | 13:59:26 local | 11:59:26 UTC | measure 13:29:26–14:29:26 | SZA 65.2 | VZA 15.1 | High | Potential swath coverage
+  NOAA-20 / VIIRS | 14:12:50 local | 12:12:50 UTC | measure 13:42:50–14:42:50 | SZA 66.3 | VZA 47.6 | Low | Potential swath coverage
+
+Wednesday 16/12/2026
+  Sentinel-3A / SLSTR | 10:54:45 local | 08:54:45 UTC | measure 10:24:45–11:24:45 | SZA 65.4 | VZA 10.1 | High | Potential swath coverage
+  PACE / OCI | 12:14:47 local | 10:14:47 UTC | measure 11:44:47–12:44:47 | SZA 61.7 | VZA 62.5 | Low | Potential swath coverage
+  NOAA-21 / VIIRS | 12:56:43 local | 10:56:43 UTC | measure 12:26:43–13:26:43 | SZA 62.0 | VZA 45.5 | Low | Potential swath coverage
+  Sentinel-5P / TROPOMI | 13:40:42 local | 11:40:42 UTC | measure 13:10:42–14:10:42 | SZA 63.9 | VZA 15.6 | High | Potential swath coverage
+  PACE / OCI | 13:51:57 local | 11:51:57 UTC | measure 13:21:57–14:21:57 | SZA 64.6 | VZA 63.2 | Low | Potential swath coverage
+  NOAA-20 / VIIRS | 13:54:00 local | 11:54:00 UTC | measure 13:24:00–14:24:00 | SZA 64.8 | VZA 25.6 | High | Potential swath coverage
+  NOAA-21 / VIIRS | 14:37:05 local | 12:37:05 UTC | measure 14:07:05–15:07:05 | SZA 68.6 | VZA 68.5 | Low | Potential swath coverage
+  Aqua / MODIS | 15:16:15 local | 13:16:15 UTC | measure 14:46:15–15:46:15 | SZA 73.1 | VZA 59.1 | Low | Potential swath coverage
+
+Thursday 17/12/2026
+  Sentinel-3B / SLSTR | 11:30:22 local | 09:30:22 UTC | measure 11:00:22–12:00:22 | SZA 63.2 | VZA 42.0 | Medium | Potential swath coverage
+  NOAA-21 / VIIRS | 12:38:02 local | 10:38:02 UTC | measure 12:08:02–13:08:02 | SZA 61.7 | VZA 59.6 | Low | Potential swath coverage
+  PACE / HARP2 | 12:49:47 local | 10:49:47 UTC | measure 12:19:47–13:19:47 | SZA 61.8 | VZA 25.5 | High | Potential swath coverage
+  PACE / OCI | 12:49:47 local | 10:49:47 UTC | measure 12:19:47–13:19:47 | SZA 61.8 | VZA 25.5 | High | Potential swath coverage
+  Sentinel-5P / TROPOMI | 13:22:01 local | 11:22:01 UTC | measure 12:52:01–13:52:01 | SZA 62.9 | VZA 40.4 | Medium | Potential swath coverage
+  NOAA-20 / VIIRS | 13:35:12 local | 11:35:12 UTC | measure 13:05:12–14:05:12 | SZA 63.6 | VZA 4.5 | High | Potential swath coverage
+  NOAA-21 / VIIRS | 14:18:08 local | 12:18:08 UTC | measure 13:48:08–14:48:08 | SZA 66.8 | VZA 58.0 | Low | Potential swath coverage
+  Aqua / MODIS | 15:53:42 local | 13:53:42 UTC | measure 15:23:42–16:06:32 | SZA 78.1 | VZA 13.0 | High | Potential swath coverage
+
+Friday 18/12/2026
+  Sentinel-3B / SLSTR | 11:04:35 local | 09:04:35 UTC | measure 10:34:35–11:34:35 | SZA 64.8 | VZA 5.7 | High | Potential swath coverage
+  Sentinel-3A / SLSTR | 11:42:36 local | 09:42:36 UTC | measure 11:12:36–12:12:36 | SZA 62.6 | VZA 53.5 | Low | Potential swath coverage
+  NOAA-21 / VIIRS | 12:19:25 local | 10:19:25 UTC | measure 11:49:25–12:49:25 | SZA 61.7 | VZA 68.9 | Low | Potential swath coverage
+  Sentinel-5P / TROPOMI | 13:03:23 local | 11:03:23 UTC | measure 12:33:23–13:33:23 | SZA 62.2 | VZA 56.3 | Low | Potential swath coverage
+  NOAA-20 / VIIRS | 13:16:27 local | 11:16:27 UTC | measure 12:46:27–13:46:27 | SZA 62.7 | VZA 32.5 | Medium | Potential swath coverage
+  PACE / HARP2 | 13:24:58 local | 11:24:58 UTC | measure 12:54:58–13:54:58 | SZA 63.0 | VZA 37.8 | Medium | Potential swath coverage
+  PACE / OCI | 13:24:58 local | 11:24:58 UTC | measure 12:54:58–13:54:58 | SZA 63.0 | VZA 37.8 | Medium | Potential swath coverage
+  NOAA-21 / VIIRS | 13:59:15 local | 11:59:15 UTC | measure 13:29:15–14:29:15 | SZA 65.2 | VZA 41.9 | Medium | Potential swath coverage
+  Sentinel-5P / TROPOMI | 14:43:33 local | 12:43:33 UTC | measure 14:13:33–15:13:33 | SZA 69.2 | VZA 61.2 | Low | Potential swath coverage
