@@ -2,7 +2,9 @@ name: Update LAPUP Satellite Overpasses
 
 on:
   schedule:
-    - cron: '0 7 * * *'
+    - cron: '37 6 * * *'
+      timezone: 'Europe/Athens'
+    - cron: '17 8 * * *'
       timezone: 'Europe/Athens'
   workflow_dispatch:
 
