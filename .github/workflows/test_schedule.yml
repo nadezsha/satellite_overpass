@@ -1,0 +1,23 @@
+name: Test GitHub Scheduler
+
+on:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check scheduler
+        run: |
+          echo "GitHub scheduler test"
+          echo "Trigger: $GITHUB_EVENT_NAME"
+          echo "Current UTC time:"
+          date -u
+          echo "Greek local time:"
+          TZ=Europe/Athens date
